@@ -28,6 +28,7 @@ useEffect(() => {
 
 
     return <>
+    <h1>nnadha</h1>
     <h1>Score card</h1>
     <h2>run: {score}</h2>
     <h2>balls: {ball}</h2>
